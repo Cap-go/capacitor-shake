@@ -86,8 +86,6 @@ npm install @capgo/capacitor-shake
 npx cap sync
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -98,6 +96,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-accelerometer`](https://github.com/Cap-go/capacitor-accelerometer) ([docs](https://capgo.app/docs/plugins/accelerometer/)) — Need more than Detecting physical device shake gestures derived from the accelerometer? `@capgo/capacitor-accelerometer` includes this plus Raw continuous X/Y/Z acceleration readings for custom gesture math, tilt controls, physics, or motion logging.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
