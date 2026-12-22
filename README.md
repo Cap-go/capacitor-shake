@@ -1,13 +1,17 @@
-# @capgo/capacitor-shake
+# Capacitor Shake Plugin: Detect Shake Gestures on iOS and Android
+
+<a id="capgocapacitor-shake"></a>
 
 Detect when users shake their phone in your Capacitor app, to open feedback, undo an action or reveal a debug menu.
+
+`@capgo/capacitor-shake` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. It fires a `shake` event from the system shake motion on iOS and from accelerometer-based detection on Android.
 
 <a href="https://capgo.app/?ref=plugin_shake"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-shake" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
   <p><b>Capgo</b>: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click.</p>
   <h2><a href="https://capgo.app/register/?ref=plugin_shake">➡️ Get started for free</a></h2>
-  <p>14-day unlimited free trial. No credit card required</p>
+  <p>14-day free trial</p>
 </div>
 
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_shake) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-shake` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-shake to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_shake) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_shake)
@@ -38,9 +42,11 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/shake/
+Read the full [Capacitor Shake plugin documentation](https://capgo.app/docs/plugins/shake/) on the Capgo docs, or start with the [Capacitor Shake getting started guide](https://capgo.app/docs/plugins/shake/getting-started/).
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -52,20 +58,11 @@ The most complete doc is available here: https://capgo.app/docs/plugins/shake/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+Upgrading an existing app from v8? Read [Migrating from v8 to v9](#migrating-from-v8-to-v9) before you run the install command, because v9 needs Capacitor 9 installed in the same step.
 
-v9 of `@capgo/capacitor-shake` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+<a id="install"></a>
 
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-shake@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Shake plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -86,6 +83,19 @@ npm install @capgo/capacitor-shake
 npx cap sync
 ```
 
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-shake` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-shake@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -96,7 +106,9 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-accelerometer`](https://github.com/Cap-go/capacitor-accelerometer) ([docs](https://capgo.app/docs/plugins/accelerometer/)) — Need more than Detecting physical device shake gestures derived from the accelerometer? `@capgo/capacitor-accelerometer` includes this plus Raw continuous X/Y/Z acceleration readings for custom gesture math, tilt controls, physics, or motion logging.
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor Shake plugin API
 
 <docgen-index>
 
